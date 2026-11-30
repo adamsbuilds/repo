@@ -1,7 +1,7 @@
 {
-  "versionCode": 174,
-  "versionName": "0.1.97",
+  "versionCode": 182,
+  "versionName": "0.1.99",
   "channel": "beta",
   "apkUrl": "https://raw.githubusercontent.com/adamsbuilds/repo/master/valflix/beta/ValFlix.apk",
-  "notes": "\u2022 Continue Watching and Next Episode cards show the episode's own picture instead of the show's artwork\n\u2022 Trakt stays linked more reliably: each sign-in renewal is sent only once and saved straight away\n\u2022 Updating ValFlix waits for a Trakt renewal in progress to finish first, so an update can't lose your Trakt link\n\u2022 If Trakt ends a sign-in, ValFlix shows \"Sign-in expired\" once and stops asking Trakt until you link it again"
+  "notes": "\u2022 Cast from your phone: the new Cast button at the top right of the player sends what you're watching to a TV (DLNA), a Roku or a Chromecast / Google TV on your Wi-Fi, and your phone becomes the remote. Rokus start from the beginning (they can't be told where to start)\n\u2022 Are you still watching? After 3 episodes in a row with no button pressed, ValFlix asks before playing the next one. Change it in Settings \u203a Playback (2\u20135 episodes, or never)\n\u2022 Shows you've watched every aired episode of get a check mark on their cards (Trakt and Simkl)\n\u2022 New titles with no IMDb ID yet (like brand-new releases) are now searched for anyway: ValFlix looks the ID up on Trakt and Simkl, then searches by name\n\u2022 Continue Watching cards can follow the poster style (Settings \u203a Appearance, when Card style is Posters)\n\u2022 Reordering rows or services in Settings: the list now scrolls with the row you're moving"
 }
