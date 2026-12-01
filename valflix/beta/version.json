@@ -1,7 +1,7 @@
 {
-  "versionCode": 182,
-  "versionName": "0.1.99",
+  "versionCode": 185,
+  "versionName": "0.1.100",
   "channel": "beta",
   "apkUrl": "https://raw.githubusercontent.com/adamsbuilds/repo/master/valflix/beta/ValFlix.apk",
-  "notes": "\u2022 Cast from your phone: the new Cast button at the top right of the player sends what you're watching to a TV (DLNA), a Roku or a Chromecast / Google TV on your Wi-Fi, and your phone becomes the remote. Rokus start from the beginning (they can't be told where to start)\n\u2022 Are you still watching? After 3 episodes in a row with no button pressed, ValFlix asks before playing the next one. Change it in Settings \u203a Playback (2\u20135 episodes, or never)\n\u2022 Shows you've watched every aired episode of get a check mark on their cards (Trakt and Simkl)\n\u2022 New titles with no IMDb ID yet (like brand-new releases) are now searched for anyway: ValFlix looks the ID up on Trakt and Simkl, then searches by name\n\u2022 Continue Watching cards can follow the poster style (Settings \u203a Appearance, when Card style is Posters)\n\u2022 Reordering rows or services in Settings: the list now scrolls with the row you're moving"
+  "notes": "\u2022 Casting finds devices much more reliably: the Cast list keeps searching for as long as it's open, stays on your Wi-Fi (phones can otherwise send the search over mobile data), and checks every address on your Wi-Fi for a Roku\n\u2022 Roku not listed? Add it by its IP address at the bottom of the Cast list (the Roku shows it under Settings \u203a Network \u203a About)\n\u2022 If a Roku refuses the video, ValFlix now says why. Rokus need Settings \u203a System \u203a Advanced system settings \u203a Control by mobile apps set to Enabled (recent Roku updates set it to Limited)"
 }
