@@ -1,7 +1,7 @@
 {
-  "versionCode": 185,
-  "versionName": "0.1.100",
+  "versionCode": 187,
+  "versionName": "0.1.101",
   "channel": "beta",
   "apkUrl": "https://raw.githubusercontent.com/adamsbuilds/repo/master/valflix/beta/ValFlix.apk",
-  "notes": "\u2022 Casting finds devices much more reliably: the Cast list keeps searching for as long as it's open, stays on your Wi-Fi (phones can otherwise send the search over mobile data), and checks every address on your Wi-Fi for a Roku\n\u2022 Roku not listed? Add it by its IP address at the bottom of the Cast list (the Roku shows it under Settings \u203a Network \u203a About)\n\u2022 If a Roku refuses the video, ValFlix now says why. Rokus need Settings \u203a System \u203a Advanced system settings \u203a Control by mobile apps set to Enabled (recent Roku updates set it to Limited)"
+  "notes": "\u2022 Casting picks a version that plays on the device: TVs, Rokus and Chromecasts play casts with their own player, which often has no sound for DTS or TrueHD audio and won't play AVI. When the file playing won't suit the device, ValFlix casts a better one from the same sources (MP4 first, then MKV with Dolby Digital/DD+/AAC audio), from the same spot. If none suits, it casts the original and says why\n\u2022 Chromecasts and Android TVs with Chromecast built in (like the Shield) now show up in the Cast list in seconds instead of minutes\n\u2022 Locking your phone while casting no longer ends the cast: ValFlix picks up where the TV has got to when you come back"
 }
