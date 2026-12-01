@@ -1,7 +1,7 @@
 {
-  "versionCode": 187,
-  "versionName": "0.1.101",
+  "versionCode": 195,
+  "versionName": "0.1.103",
   "channel": "beta",
   "apkUrl": "https://raw.githubusercontent.com/adamsbuilds/repo/master/valflix/beta/ValFlix.apk",
-  "notes": "\u2022 Casting picks a version that plays on the device: TVs, Rokus and Chromecasts play casts with their own player, which often has no sound for DTS or TrueHD audio and won't play AVI. When the file playing won't suit the device, ValFlix casts a better one from the same sources (MP4 first, then MKV with Dolby Digital/DD+/AAC audio), from the same spot. If none suits, it casts the original and says why\n\u2022 Chromecasts and Android TVs with Chromecast built in (like the Shield) now show up in the Cast list in seconds instead of minutes\n\u2022 Locking your phone while casting no longer ends the cast: ValFlix picks up where the TV has got to when you come back"
+  "notes": "\u2022 Check marks on fully watched shows now show up on Home and the TV Shows rows straight away, without opening the show first (switching tabs while ValFlix was still loading your watch history used to cut the list off)\n\u2022 Lighter on start-up: your watch history is read in the background, and each show's episode count uses a smaller TMDb request that's kept for 12 hours\n\u2022 Logs now show how many watched shows came back from your watch provider, and which shows got a check mark"
 }
