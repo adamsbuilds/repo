@@ -1,7 +1,7 @@
 {
-  "versionCode": 195,
-  "versionName": "0.1.103",
+  "versionCode": 197,
+  "versionName": "0.1.104",
   "channel": "beta",
   "apkUrl": "https://raw.githubusercontent.com/adamsbuilds/repo/master/valflix/beta/ValFlix.apk",
-  "notes": "\u2022 Check marks on fully watched shows now show up on Home and the TV Shows rows straight away, without opening the show first (switching tabs while ValFlix was still loading your watch history used to cut the list off)\n\u2022 Lighter on start-up: your watch history is read in the background, and each show's episode count uses a smaller TMDb request that's kept for 12 hours\n\u2022 Logs now show how many watched shows came back from your watch provider, and which shows got a check mark"
+  "notes": "\u2022 Check marks on fully watched shows now show on Home and every row without opening the show first. Since a Trakt change this summer, ValFlix's watched-shows list came back without any episodes; it now asks for them, and goes through every page of your shows instead of only the first 100\n\u2022 Logs show how many watched shows came back from Trakt"
 }
