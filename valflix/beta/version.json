@@ -1,7 +1,7 @@
 {
-  "versionCode": 203,
-  "versionName": "0.1.106",
+  "versionCode": 209,
+  "versionName": "0.1.108",
   "channel": "beta",
   "apkUrl": "https://raw.githubusercontent.com/adamsbuilds/repo/master/valflix/beta/ValFlix.apk",
-  "notes": "\u2022 New: Settings > Appearance > Visual Style. Auto (the default) picks the layout from your device, as before. Android TV gives the remote layout everywhere, including the player's remote controls; Touch Device gives the phone and tablet layout with tap controls\n\u2022 For Android boxes that run plain Android rather than Android TV: if ValFlix shows the phone/tablet look or the player's buttons don't highlight with the remote, set Visual Style to Android TV"
+  "notes": "\u2022 New Home rows to choose from: UFC Events (the numbered events) and UFC Fight Night (Fight Night and UFC on ESPN/ABC cards), newest event first, loading older events as you scroll. They start switched off: turn them on in Settings > Rows > Home\n\u2022 Home's info panel waits a moment for the next title's details and logo, then fades in smoothly\n\u2022 Shorter info line: the rating first, then one main genre (no more Movie / TV Show)\n\u2022 Cards for shows you've started show how many episodes are left (for example \"5 left\")\n\u2022 Progress on cards is now just the bar, without the percentage\n\u2022 Show page: upcoming episodes are marked UPCOMING with when they air, in blue (times from Trakt or Simkl, otherwise TMDb's date); you can still pick one to look for sources\n\u2022 Show page: the header sits higher with tighter spacing, and episode plots can run to 3 lines\n\u2022 Search: titles with no artwork now show up too, after the ones with artwork"
 }
