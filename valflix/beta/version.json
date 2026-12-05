@@ -1,7 +1,7 @@
 {
-  "versionCode": 209,
-  "versionName": "0.1.108",
+  "versionCode": 211,
+  "versionName": "0.1.109",
   "channel": "beta",
   "apkUrl": "https://raw.githubusercontent.com/adamsbuilds/repo/master/valflix/beta/ValFlix.apk",
-  "notes": "\u2022 New Home rows to choose from: UFC Events (the numbered events) and UFC Fight Night (Fight Night and UFC on ESPN/ABC cards), newest event first, loading older events as you scroll. They start switched off: turn them on in Settings > Rows > Home\n\u2022 Home's info panel waits a moment for the next title's details and logo, then fades in smoothly\n\u2022 Shorter info line: the rating first, then one main genre (no more Movie / TV Show)\n\u2022 Cards for shows you've started show how many episodes are left (for example \"5 left\")\n\u2022 Progress on cards is now just the bar, without the percentage\n\u2022 Show page: upcoming episodes are marked UPCOMING with when they air, in blue (times from Trakt or Simkl, otherwise TMDb's date); you can still pick one to look for sources\n\u2022 Show page: the header sits higher with tighter spacing, and episode plots can run to 3 lines\n\u2022 Search: titles with no artwork now show up too, after the ones with artwork"
+  "notes": "\u2022 Movie pages sit higher, like TV show pages: Cast & Crew and More Like This come up, and movie plots can run to 5 lines (shorter plots just take less room)\n\u2022 On TVs, the title, info and plot take a fixed 55% of the screen on movie, show and anime pages, so plots run wider\n\u2022 Ratings from MDBList now show as icons (IMDb, Rotten Tomatoes fresh or rotten, RT Audience, Metacritic, Letterboxd, Trakt, TMDb, MDBList score, Roger Ebert, MyAnimeList)\n\u2022 Choose which ratings show: Settings > Ratings lists every source with its own switch (all on to start)\n\u2022 With the TMDb rating icon on, the star score leaves the info line so it isn't shown twice"
 }
