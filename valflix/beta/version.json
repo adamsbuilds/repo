@@ -1,7 +1,7 @@
 {
-  "versionCode": 211,
-  "versionName": "0.1.109",
+  "versionCode": 216,
+  "versionName": "0.1.110",
   "channel": "beta",
   "apkUrl": "https://raw.githubusercontent.com/adamsbuilds/repo/master/valflix/beta/ValFlix.apk",
-  "notes": "\u2022 Movie pages sit higher, like TV show pages: Cast & Crew and More Like This come up, and movie plots can run to 5 lines (shorter plots just take less room)\n\u2022 On TVs, the title, info and plot take a fixed 55% of the screen on movie, show and anime pages, so plots run wider\n\u2022 Ratings from MDBList now show as icons (IMDb, Rotten Tomatoes fresh or rotten, RT Audience, Metacritic, Letterboxd, Trakt, TMDb, MDBList score, Roger Ebert, MyAnimeList)\n\u2022 Choose which ratings show: Settings > Ratings lists every source with its own switch (all on to start)\n\u2022 With the TMDb rating icon on, the star score leaves the info line so it isn't shown twice"
+  "notes": "\u2022 Back from a movie or show page now returns you to the exact row and card you left from, fading in already in place (switching tabs still starts fresh at the top)\n\u2022 Tabs show their rows as each one finishes loading instead of waiting for the slowest, so Home, Movies, TV Shows and Anime open much faster\n\u2022 Recently Watched, Watchlist and Recommended for You load far quicker, especially on the Anime and TV Shows tabs\n\u2022 Trending Anime loads faster\n\u2022 The background image now changes with the logo and plot once you stop on a title, instead of loading every backdrop while you hold left or right\n\u2022 Match frame rate now works with MKV files: when a file doesn't say its frame rate, ValFlix measures it from the video and switches the TV to match (no longer marked as testing)\n\u2022 Switching to a source with a different frame rate matches the TV again\n\u2022 Better playback logs for Send log: short buffering moments, dropped frames per source, and audio output restarts with their likely cause"
 }
