@@ -7,4 +7,4 @@ Downloader Code:
 6650455
 
 Kodi Repository:
-add source:  https://adamsbuilds.github.io/rep
+add source:  https://adamsbuilds.github.io/repo
