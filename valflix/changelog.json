@@ -1,5 +1,25 @@
 [
  {
+  "version": "0.1.111",
+  "date": "2026-12-06",
+  "notes": [
+   "Back from a movie or show page returns you to the exact row and card you left from (switching tabs still starts fresh)",
+   "Faster tabs: rows appear as each one loads, and Recently Watched, Watchlist, Recommended for You and Trending Anime load much quicker",
+   "The background, logo and plot change together once you stop on a title",
+   "New Home rows to choose from: UFC Events and UFC Fight Night, newest first, loading older events as you scroll (off to start: Settings › Rows › Home)",
+   "Shorter info line: the rating first, then one main genre",
+   "Cards for shows you've started show how many episodes are left, and progress is just the bar",
+   "Show pages: upcoming episodes are marked UPCOMING with when they air; the header sits higher and episode plots run to 3 lines",
+   "Movie pages sit higher like show pages, with plots up to 5 lines; on TVs the title, info and plot take a fixed 55% of the screen",
+   "Ratings from MDBList show as icons (IMDb, Rotten Tomatoes, RT Audience, Metacritic, Letterboxd, Trakt, TMDb, MDBList, Roger Ebert, MyAnimeList), each with its own switch in Settings › Ratings",
+   "Search: titles with no artwork show up too, after the ones with artwork",
+   "Match frame rate works with MKV files (ValFlix measures the frame rate when the file doesn't say) and matches again when you switch source",
+   "Casting to Roku works on Rokus without Roku's own Play on Roku player, through the free Media Assistant app (ValFlix opens its Channel Store page if it's missing), and picks versions a Roku can play",
+   "Changelog in Settings › About: what changed in each release",
+   "Better playback details in Send log"
+  ]
+ },
+ {
   "version": "0.1.107",
   "date": "2026-12-03",
   "notes": [
