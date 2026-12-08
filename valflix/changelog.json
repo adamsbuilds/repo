@@ -1,21 +1,42 @@
 [
  {
+  "version": "0.1.114",
+  "date": "2026-12-08",
+  "notes": [
+   "Source filters now decide what plays: pick a source from a debrid's tab (TorBox, Premiumize\u2026) and it plays through that debrid only; if one fails, the next on that tab is tried",
+   "New Group sources setting (Settings \u203a Sources & Playback \u203a Sources, on by default): turn it off for one row per debrid, sorted by quality, then your service priority",
+   "3D releases, plus trailers, teasers, featurettes and samples, are hidden by default (under \"Hidden by settings\"), with Show 3D releases and Show trailers switches to bring them back. Shows like Trailer Park Boys aren't affected",
+   "If a source you picked won't play, the next one in the same list is tried, and the player's Change source offers the list you picked from",
+   "If a debrid refuses a link before anything plays, ValFlix tries the same source through another debrid it's cached on",
+   "New default debrid order: TorBox, Premiumize, AllDebrid, Offcloud, then Real-Debrid (an order you've set in Settings \u203a Service priority is kept)",
+   "Anime episodes are matched more accurately: releases like \"The Final Season Part 3 - 02\" or \"2nd Season - 03\" no longer show (or play) for the wrong episode, and OAD/OVA batches no longer show for regular episodes",
+   "Anime batches play the right file: packs that number episodes as \"Show - 03\" or \"S1 - 03\" now play instead of failing",
+   "Sign-ins stay linked more reliably: PunchPlay, MDBList, Simkl and Real-Debrid now save each renewed sign-in straight away and handle a dropped connection safely",
+   "If a service stops accepting your sign-in, Settings shows \"Sign-in expired\" with a prompt to link again (instead of \"Linked\"), and ValFlix tells you once instead of failing quietly",
+   "Marking watched or unwatched now says so when a service refuses it",
+   "On new installs, Roger Ebert and MyAnimeList ratings start off so ratings fit on one line (turn them on any time in Settings \u203a Ratings)",
+   "Updating on TVs and boxes where Android won't let ValFlix reopen itself: a note now says ValFlix will close to install and to open it again afterwards (it installs by itself after a few seconds)",
+   "New in Settings \u203a About: Licence & credits",
+   "Better logs for Send log: which file inside a torrent played, sign-in renewals, and no audio warnings from skipping around"
+  ]
+ },
+ {
   "version": "0.1.111",
   "date": "2026-12-06",
   "notes": [
    "Back from a movie or show page returns you to the exact row and card you left from (switching tabs still starts fresh)",
    "Faster tabs: rows appear as each one loads, and Recently Watched, Watchlist, Recommended for You and Trending Anime load much quicker",
    "The background, logo and plot change together once you stop on a title",
-   "New Home rows to choose from: UFC Events and UFC Fight Night, newest first, loading older events as you scroll (off to start: Settings › Rows › Home)",
+   "New Home rows to choose from: UFC Events and UFC Fight Night, newest first, loading older events as you scroll (off to start: Settings \u203a Rows \u203a Home)",
    "Shorter info line: the rating first, then one main genre",
    "Cards for shows you've started show how many episodes are left, and progress is just the bar",
    "Show pages: upcoming episodes are marked UPCOMING with when they air; the header sits higher and episode plots run to 3 lines",
    "Movie pages sit higher like show pages, with plots up to 5 lines; on TVs the title, info and plot take a fixed 55% of the screen",
-   "Ratings from MDBList show as icons (IMDb, Rotten Tomatoes, RT Audience, Metacritic, Letterboxd, Trakt, TMDb, MDBList, Roger Ebert, MyAnimeList), each with its own switch in Settings › Ratings",
+   "Ratings from MDBList show as icons (IMDb, Rotten Tomatoes, RT Audience, Metacritic, Letterboxd, Trakt, TMDb, MDBList, Roger Ebert, MyAnimeList), each with its own switch in Settings \u203a Ratings",
    "Search: titles with no artwork show up too, after the ones with artwork",
    "Match frame rate works with MKV files (ValFlix measures the frame rate when the file doesn't say) and matches again when you switch source",
    "Casting to Roku works on Rokus without Roku's own Play on Roku player, through the free Media Assistant app (ValFlix opens its Channel Store page if it's missing), and picks versions a Roku can play",
-   "Changelog in Settings › About: what changed in each release",
+   "Changelog in Settings \u203a About: what changed in each release",
    "Better playback details in Send log"
   ]
  },
@@ -23,12 +44,12 @@
   "version": "0.1.107",
   "date": "2026-12-03",
   "notes": [
-   "New Anime tab after TV Shows: Japanese animation and anything TMDb tags as anime, with its own rows (trending, popular, airing this season, top rated, genres, your watchlist and history). Anime is kept out of Movies and TV Shows. Settings › Appearance › Anime tab hides it and puts anime back in Movies and TV Shows",
+   "New Anime tab after TV Shows: Japanese animation and anything TMDb tags as anime, with its own rows (trending, popular, airing this season, top rated, genres, your watchlist and history). Anime is kept out of Movies and TV Shows. Settings \u203a Appearance \u203a Anime tab hides it and puts anime back in Movies and TV Shows",
    "New rows to choose from, including Dark Fantasy, Epic Fantasy and True Crime. New installs start with a new default set of rows; if you already set up your rows, they stay as they are and the new ones are added switched off",
-   "Restore all rows (Settings › Appearance) puts every screen back to ValFlix's default rows and order",
+   "Restore all rows (Settings \u203a Appearance) puts every screen back to ValFlix's default rows and order",
    "Rows keep loading as you scroll to the end, instead of stopping after the first page",
    "Favorites: long-press any title, or use the heart on its page. Library gets Favorite Movies, Favorite Shows and Favorite Anime rows, and favorited cards show a heart",
-   "Visual Style (Settings › Appearance): Auto picks the layout from your device, as before. Android TV gives the remote layout everywhere, including the player's remote controls; Touch Device gives the phone and tablet layout. If you're on an Android box that runs plain Android and ValFlix looks like a phone app, or the player's buttons don't highlight with the remote, choose Android TV",
+   "Visual Style (Settings \u203a Appearance): Auto picks the layout from your device, as before. Android TV gives the remote layout everywhere, including the player's remote controls; Touch Device gives the phone and tablet layout. If you're on an Android box that runs plain Android and ValFlix looks like a phone app, or the player's buttons don't highlight with the remote, choose Android TV",
    "Check marks for fully watched shows now show up on Home for everyone with a Trakt account, including big watch histories",
    "Trakt: ValFlix checks whether anything changed on Trakt before reloading your watched lists, so returning to Home is quicker",
    "Faster browsing: TMDb answers are read in the background instead of holding up the screen, loaded pages are kept longer, and anime rows ask TMDb for less at a time",
@@ -58,7 +79,7 @@
    "Player: separate Audio, Subtitles and Video buttons, each with its own panel and tabs to hop between them. Menus are see-through so the video stays visible",
    "New Sound choice: Original, Dialogue boost (clearer voices) or Night mode (loud scenes down, quiet talking up), remembered on each device",
    "New Picture choice: Fit, Fill, Stretch or Zoom. OK now brings up the controls first; OK again pauses",
-   "Dolby Vision your TV can't do (profile 7 on many TVs, Sony's included) plays its HDR10 picture with the right colours. TVs that do Dolby Vision keep it. New setting: Dolby Vision › Play as HDR10",
+   "Dolby Vision your TV can't do (profile 7 on many TVs, Sony's included) plays its HDR10 picture with the right colours. TVs that do Dolby Vision keep it. New setting: Dolby Vision \u203a Play as HDR10",
    "Info panel shows the TV's real output resolution",
    "Continue Watching and Next Episode cards show the episode's own picture",
    "Dropped streams: leaving a stuck or switching source keeps your spot; a server that never answers is given up on after about 30 seconds; a fresh link comes from another linked debrid when the file is cached there; a source that won't start is dropped after 45 seconds and Sources opens again",
@@ -72,12 +93,12 @@
   "version": "0.1.90",
   "date": "2026-11-26",
   "notes": [
-   "New: Watch provider (Settings › Accounts) — ValFlix on this device, Trakt, Simkl, MDBList or PunchPlay drives check marks, resume points, Next Episode and your rows. What you watch goes to that provider",
+   "New: Watch provider (Settings \u203a Accounts) \u2014 ValFlix on this device, Trakt, Simkl, MDBList or PunchPlay drives check marks, resume points, Next Episode and your rows. What you watch goes to that provider",
    "Simkl rebuilt with its new sign-in (anime episodes map to Simkl's numbering); MDBList signs in with a code/QR and adds history, progress, watchlist, lists and IMDb/RT/Metacritic/Letterboxd ratings; new PunchPlay support",
-   "Add to list shows every account's watchlist and lists; Search finds your own lists and public Trakt/MDBList lists; each account's rows can be added under Appearance › Rows",
+   "Add to list shows every account's watchlist and lists; Search finds your own lists and public Trakt/MDBList lists; each account's rows can be added under Appearance \u203a Rows",
    "Trakt: your whole watch history loads, not just the first 100 movies",
    "Rewatching: something watched before now offers Resume when you stopped partway",
-   "Subtitle search in the player (Audio & Subtitles › Search subtitles…) from OpenSubtitles: your languages first, then ones made for your exact file and frame rate. Optional Auto-fetch setting and OpenSubtitles sign-in",
+   "Subtitle search in the player (Audio & Subtitles \u203a Search subtitles\u2026) from OpenSubtitles: your languages first, then ones made for your exact file and frame rate. Optional Auto-fetch setting and OpenSubtitles sign-in",
    "New Info button in the player: full details on the file, video, HDR, audio, decoders, display and buffer",
    "Audio: plays the file's default track in your language instead of the highest bitrate one, and Atmos is sent as plain DD+ (fixes silent audio on some soundbars and TVs)",
    "Trailers download a piece at a time, so they no longer stall partway",
@@ -105,7 +126,7 @@
    "Smoother scrolling and steadier navigation throughout (rows, show pages, lists)",
    "Show pages open on the season and episode you're up to; hold OK on a season to mark it watched/unwatched",
    "Continue Watching, Next Episode and Movies in Progress go straight to sources",
-   "Trakt: like/unlike lists, Add to list… (with New list…), Remove from list",
+   "Trakt: like/unlike lists, Add to list\u2026 (with New list\u2026), Remove from list",
    "Next Episode rows update as soon as you finish an episode",
    "Anime releases with compressed subtitles now play; AV1 files your device can't play are skipped",
    "TorBox and Offcloud no longer leave played items in your account",
@@ -116,7 +137,7 @@
   "version": "0.1.68",
   "date": "2026-11-21",
   "notes": [
-   "Receive Beta Versions (Settings › About): get new versions early for testing",
+   "Receive Beta Versions (Settings \u203a About): get new versions early for testing",
    "Send log asks what went wrong, then sends it straight to the developer (now includes the previous session too)",
    "Pressing down from the top menu into Settings starts on the categories"
   ]
@@ -130,7 +151,7 @@
    "Search results and list grids follow your card style and size",
    "Card sizes simplified: Small or Large for posters and landscape",
    "Voice search listens inside ValFlix (asks for the microphone once)",
-   "Search bar and mic centred; scraper servers picked from a list (with Custom address…)",
+   "Search bar and mic centred; scraper servers picked from a list (with Custom address\u2026)",
    "ValFlix titles now show up in the TV's own search",
    "New installs start with a default set of sources switched on, English audio and forced subtitles (existing settings unchanged)"
   ]
@@ -141,10 +162,10 @@
   "notes": [
    "Cast pages: press an actor to see their photo, bio, movies and shows",
    "Speed & Sync in Audio & Subtitles: playback speed and audio sync (saved for every video)",
-   "Match frame rate and Remember source in Settings › Playback",
+   "Match frame rate and Remember source in Settings \u203a Playback",
    "Android TV home: your in-progress titles and next episodes appear in the TV's Watch Next row",
-   "Voice search: mic button in Search, remote search key, and \"search for … on ValFlix\"",
-   "Send log in Settings › About (and on the crash screen): link + QR code to share",
+   "Voice search: mic button in Search, remote search key, and \"search for \u2026 on ValFlix\"",
+   "Send log in Settings \u203a About (and on the crash screen): link + QR code to share",
    "Logins are now stored encrypted",
    "Fixed: running out of memory on some TVs; hold-OK menu no longer presses its first button; rows refresh after Mark watched / Clear progress"
   ]
@@ -168,7 +189,7 @@
   "date": "2026-11-20",
   "notes": [
    "More sources, including two made for anime",
-   "Easynews: sign in under Settings › Scrapers and play straight from Easynews",
+   "Easynews: sign in under Settings \u203a Scrapers and play straight from Easynews",
    "Usenet: add your Newznab indexers; plays through TorBox",
    "Better anime matching (episode numbers counted from the start, romaji titles)",
    "Up/Down between rows can no longer get stuck, and Library rows no longer bounce"
@@ -197,7 +218,7 @@
   "date": "2026-11-19",
   "notes": [
    "Continue Watching, Next Episode, In Progress and Recently Watched rows from Trakt (and Simkl), plus what you watch in ValFlix",
-   "Choose which rows each screen shows and their order: Settings › Appearance › Rows",
+   "Choose which rows each screen shows and their order: Settings \u203a Appearance \u203a Rows",
    "Resume asks whether to pick up where you left off or start from the beginning",
    "Cleaner subtitles with no black box",
    "Long descriptions scroll so you can read all of them",
