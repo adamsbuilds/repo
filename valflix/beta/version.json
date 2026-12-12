@@ -3,5 +3,5 @@
   "versionName": "0.1.116",
   "channel": "official",
   "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.116/ValFlix.apk",
-  "notes": "\u2022 First official release candidate\n\u2022 ValFlix no longer comes with any sources: add the ones you use in Settings \u203a Add-ons (a Stremio-compatible add-on link, your own torrent indexer, Easynews or Usenet)\n\u2022 New: Settings \u203a Transfer copies your settings to another device, and Paste from phone fills in long links and keys"
+  "notes": "\u2022 First official release candidate"
 }
