@@ -1,7 +1,7 @@
 {
-  "versionCode": 259,
-  "versionName": "0.1.116",
+  "versionCode": 262,
+  "versionName": "0.1.117",
   "channel": "official",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.116/ValFlix.apk",
-  "notes": "\u2022 First official release candidate"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.117/ValFlix.apk",
+  "notes": "\u2022 Gentler on your accounts: ValFlix now paces its requests to Trakt, Simkl, MDBList, PunchPlay, your debrids and other services, and waits when one asks it to slow down (a short note tells you when a service is busy)\n\u2022 Watched marks no longer disappear when a service is slow to answer, and Simkl only downloads what changed instead of your whole library\n\u2022 Long-press changes (mark watched, remove from Continue Watching and more) update right away, and the page stays where you were instead of jumping back to the start\n\u2022 Check marks on Home rows now show for MDBList and PunchPlay too\n\u2022 Autoplay stops after 5 sources that won't play and shows you the list\n\u2022 New Sort By in the long-press menu of watchlists, lists, collections, Favorites and cloud rows: title, recently added, release date, rating or last watched\n\u2022 Episode lists show each episode's air date next to its runtime\n\u2022 New in Settings under Not out yet: hide unreleased movies and unaired episodes (both shown unless you change them)\n\u2022 Add-ons can be moved up or down (searching and the source tabs follow that order), and removing an add-on with a long link works again\n\u2022 Visual Style stays with each device when you move your settings to another one\n\u2022 Send log now lists your add-ons, with any keys taken out, to help sort out problems"
 }

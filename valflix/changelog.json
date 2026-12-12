@@ -1,5 +1,22 @@
 [
  {
+  "version": "0.1.117",
+  "date": "2026-12-12",
+  "notes": [
+   "Gentler on your accounts: ValFlix now paces its requests to Trakt, Simkl, MDBList, PunchPlay, your debrids and other services, and waits when one asks it to slow down (a short note tells you when a service is busy)",
+   "Watched marks no longer disappear when a service is slow to answer, and Simkl only downloads what changed instead of your whole library",
+   "Long-press changes (mark watched, remove from Continue Watching and more) update right away, and the page stays where you were instead of jumping back to the start",
+   "Check marks on Home rows now show for MDBList and PunchPlay too",
+   "Autoplay stops after 5 sources that won't play and shows you the list",
+   "New Sort By in the long-press menu of watchlists, lists, collections, Favorites and cloud rows: title, recently added, release date, rating or last watched",
+   "Episode lists show each episode's air date next to its runtime",
+   "New in Settings under Not out yet: hide unreleased movies and unaired episodes (both shown unless you change them)",
+   "Add-ons can be moved up or down (searching and the source tabs follow that order), and removing an add-on with a long link works again",
+   "Visual Style stays with each device when you move your settings to another one",
+   "Send log now lists your add-ons, with any keys taken out, to help sort out problems"
+  ]
+ },
+ {
   "version": "0.1.116",
   "date": "2026-12-11",
   "notes": [
