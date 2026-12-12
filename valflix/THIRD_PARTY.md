@@ -59,3 +59,11 @@ Upstream sources: [mpv](https://github.com/mpv-player/mpv), [FFmpeg](https://ffm
 | AndroidX Media3 (ExoPlayer) | 1.9.4 | Apache 2.0 |
 | Media3 AV1 extension with dav1d | 1.9.4 / dav1d 1.5.1 | Apache 2.0 / BSD 2-Clause |
 | Jellyfin Media3 FFmpeg audio decoder | 1.9.0+1 | FFmpeg built as LGPL |
+
+## Other components
+
+| Library | Version | Licence |
+| --- | --- | --- |
+| NewPipe Extractor (trailers) | 0.26.5 | GPL-3.0 |
+| OkHttp | 4.12.0 | Apache 2.0 |
+| ZXing core (QR codes) | 3.5.3 | Apache 2.0 |
