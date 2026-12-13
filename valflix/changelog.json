@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.1.119",
+  "date": "2026-12-13",
+  "notes": [
+   "With MDBList, Next Episode and Continue Watching now come from MDBList's own Up Next, so they match what you see on its website",
+   "With MDBList, the Recommended rows are filled: \"Rising Fast\" for free accounts, your own sections for MDBList supporters",
+   "With MDBList, ValFlix no longer reloads your rows about once a minute when nothing changed, saving requests from your daily allowance",
+   "Recently Watched shows the latest episode you've seen for MDBList and PunchPlay",
+   "Anime and TV Shows open on their top row, and focus no longer jumps between rows when your rows refresh",
+   "Send log shows more about PunchPlay sign-ins, to help sort out PunchPlay disconnecting"
+  ]
+ },
+ {
   "version": "0.1.118",
   "date": "2026-12-13",
   "notes": [
