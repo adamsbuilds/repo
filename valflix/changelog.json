@@ -1,5 +1,22 @@
 [
  {
+  "version": "0.1.118",
+  "date": "2026-12-13",
+  "notes": [
+   "PunchPlay lists open properly now (they used to come up empty), and lists PunchPlay fills by itself are marked read-only",
+   "Your PunchPlay Watchlist now shows in the Watchlist rows, and adding or removing titles goes to it",
+   "PunchPlay starts much faster after the first time: your watch history is kept on the device and only what's new is fetched",
+   "Marking something watched that you'd stopped part-way through also clears its progress bar",
+   "Rows update by themselves when you change something on a service's website or another device (checked every 5 minutes, and when you come back to ValFlix)",
+   "Simpler row choices: one Continue Watching, Next Episode, Recently Watched, Watchlist and Recommended row each, following your watch provider, plus a Collection row for each linked service that has one. Rows you'd set up carry over",
+   "With MDBList as your watch provider, the Recommended rows are filled from MDBList, and MDBList has Collection rows",
+   "Movies, TV Shows and Anime each open at their own top instead of part-way down",
+   "On a show's page, pressing down from Trailer, Watchlist or Favorite goes to the season row",
+   "Add to list shows your PunchPlay Watchlist once and leaves out lists that can't be changed",
+   "Send log now shows each page's rows in order, and which are hidden because they're empty"
+  ]
+ },
+ {
   "version": "0.1.117",
   "date": "2026-12-12",
   "notes": [
