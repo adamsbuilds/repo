@@ -1,55 +1,72 @@
 [
- {
-  "version": "0.1.119",
-  "date": "2026-12-13",
-  "notes": [
-   "With MDBList, Next Episode and Continue Watching now come from MDBList's own Up Next, so they match what you see on its website",
-   "With MDBList, the Recommended rows are filled: \"Rising Fast\" for free accounts, your own sections for MDBList supporters",
-   "With MDBList, ValFlix no longer reloads your rows about once a minute when nothing changed, saving requests from your daily allowance",
-   "Recently Watched shows the latest episode you've seen for MDBList and PunchPlay",
-   "Anime and TV Shows open on their top row, and focus no longer jumps between rows when your rows refresh",
-   "Send log shows more about PunchPlay sign-ins, to help sort out PunchPlay disconnecting"
-  ]
- },
- {
-  "version": "0.1.118",
-  "date": "2026-12-13",
-  "notes": [
-   "PunchPlay lists open properly now (they used to come up empty), and lists PunchPlay fills by itself are marked read-only",
-   "Your PunchPlay Watchlist now shows in the Watchlist rows, and adding or removing titles goes to it",
-   "PunchPlay starts much faster after the first time: your watch history is kept on the device and only what's new is fetched",
-   "Marking something watched that you'd stopped part-way through also clears its progress bar",
-   "Rows update by themselves when you change something on a service's website or another device (checked every 5 minutes, and when you come back to ValFlix)",
-   "Simpler row choices: one Continue Watching, Next Episode, Recently Watched, Watchlist and Recommended row each, following your watch provider, plus a Collection row for each linked service that has one. Rows you'd set up carry over",
-   "With MDBList as your watch provider, the Recommended rows are filled from MDBList, and MDBList has Collection rows",
-   "Movies, TV Shows and Anime each open at their own top instead of part-way down",
-   "On a show's page, pressing down from Trailer, Watchlist or Favorite goes to the season row",
-   "Add to list shows your PunchPlay Watchlist once and leaves out lists that can't be changed",
-   "Send log now shows each page's rows in order, and which are hidden because they're empty"
-  ]
- },
- {
-  "version": "0.1.117",
-  "date": "2026-12-12",
-  "notes": [
-   "Gentler on your accounts: ValFlix now paces its requests to Trakt, Simkl, MDBList, PunchPlay, your debrids and other services, and waits when one asks it to slow down (a short note tells you when a service is busy)",
-   "Watched marks no longer disappear when a service is slow to answer, and Simkl only downloads what changed instead of your whole library",
-   "Long-press changes (mark watched, remove from Continue Watching and more) update right away, and the page stays where you were instead of jumping back to the start",
-   "Check marks on Home rows now show for MDBList and PunchPlay too",
-   "Autoplay stops after 5 sources that won't play and shows you the list",
-   "New Sort By in the long-press menu of watchlists, lists, collections, Favorites and cloud rows: title, recently added, release date, rating or last watched",
-   "Episode lists show each episode's air date next to its runtime",
-   "New in Settings under Not out yet: hide unreleased movies and unaired episodes (both shown unless you change them)",
-   "Add-ons can be moved up or down (searching and the source tabs follow that order), and removing an add-on with a long link works again",
-   "Visual Style stays with each device when you move your settings to another one",
-   "Send log now lists your add-ons, with any keys taken out, to help sort out problems"
-  ]
- },
- {
-  "version": "0.1.116",
-  "date": "2026-12-11",
-  "notes": [
-   "First official release candidate"
-  ]
- }
+  {
+    "version": "0.1.120",
+    "date": "2026-12-13",
+    "notes": [
+      "Season buttons are now numbered \"Season 1\", \"Season 2\" and so on, with \"Specials\" for season 0. A season's own title, when it has one, shows just below the buttons",
+      "On TV and tablets, moving to an episode on a show page shows that episode's title, plot and ratings at the top, and episode cards are more compact",
+      "With MDBList ratings off, the ★ score on a show page is the focused episode's own TMDb rating",
+      "On Home and the other tabs, Continue Watching and Next Episode cards show that episode's title, plot and rating at the top instead of the show's",
+      "Add-ons can be turned off and on from their menu without removing them, and each add-on shows whether it's On or Off",
+      "With Trakt, TV Shows and Home load faster: Next Episode is kept until Trakt says something changed",
+      "With Simkl, ValFlix uses far fewer requests from your daily allowance (500 a day on a free account, shared with your other devices and apps). It only reads what changed, and checks for changes made elsewhere every 15 minutes",
+      "With Simkl, marking watched and watchlist changes now always find the right title. Some shows could be mistaken for a movie",
+      "Fixed a second player sometimes starting behind the first when you picked a source with Autoplay or Remember source on, which could leave a title stuck in Continue Watching",
+      "Settings asks your linked services for your account details less often, saving requests",
+      "Log submission refinements"
+    ]
+  },
+  {
+    "version": "0.1.119",
+    "date": "2026-12-13",
+    "notes": [
+      "With MDBList, Next Episode and Continue Watching now come from MDBList's own Up Next, so they match what you see on its website",
+      "With MDBList, the Recommended rows are filled: \"Rising Fast\" for free accounts, your own sections for MDBList supporters",
+      "With MDBList, ValFlix no longer reloads your rows about once a minute when nothing changed, saving requests from your daily allowance",
+      "Recently Watched shows the latest episode you've seen for MDBList and PunchPlay",
+      "Anime and TV Shows open on their top row, and focus no longer jumps between rows when your rows refresh",
+      "Send log shows more about PunchPlay sign-ins, to help sort out PunchPlay disconnecting"
+    ]
+  },
+  {
+    "version": "0.1.118",
+    "date": "2026-12-13",
+    "notes": [
+      "PunchPlay lists open properly now (they used to come up empty), and lists PunchPlay fills by itself are marked read-only",
+      "Your PunchPlay Watchlist now shows in the Watchlist rows, and adding or removing titles goes to it",
+      "PunchPlay starts much faster after the first time: your watch history is kept on the device and only what's new is fetched",
+      "Marking something watched that you'd stopped part-way through also clears its progress bar",
+      "Rows update by themselves when you change something on a service's website or another device (checked every 5 minutes, and when you come back to ValFlix)",
+      "Simpler row choices: one Continue Watching, Next Episode, Recently Watched, Watchlist and Recommended row each, following your watch provider, plus a Collection row for each linked service that has one. Rows you'd set up carry over",
+      "With MDBList as your watch provider, the Recommended rows are filled from MDBList, and MDBList has Collection rows",
+      "Movies, TV Shows and Anime each open at their own top instead of part-way down",
+      "On a show's page, pressing down from Trailer, Watchlist or Favorite goes to the season row",
+      "Add to list shows your PunchPlay Watchlist once and leaves out lists that can't be changed",
+      "Send log now shows each page's rows in order, and which are hidden because they're empty"
+    ]
+  },
+  {
+    "version": "0.1.117",
+    "date": "2026-12-12",
+    "notes": [
+      "Gentler on your accounts: ValFlix now paces its requests to Trakt, Simkl, MDBList, PunchPlay, your debrids and other services, and waits when one asks it to slow down (a short note tells you when a service is busy)",
+      "Watched marks no longer disappear when a service is slow to answer, and Simkl only downloads what changed instead of your whole library",
+      "Long-press changes (mark watched, remove from Continue Watching and more) update right away, and the page stays where you were instead of jumping back to the start",
+      "Check marks on Home rows now show for MDBList and PunchPlay too",
+      "Autoplay stops after 5 sources that won't play and shows you the list",
+      "New Sort By in the long-press menu of watchlists, lists, collections, Favorites and cloud rows: title, recently added, release date, rating or last watched",
+      "Episode lists show each episode's air date next to its runtime",
+      "New in Settings under Not out yet: hide unreleased movies and unaired episodes (both shown unless you change them)",
+      "Add-ons can be moved up or down (searching and the source tabs follow that order), and removing an add-on with a long link works again",
+      "Visual Style stays with each device when you move your settings to another one",
+      "Send log now lists your add-ons, with any keys taken out, to help sort out problems"
+    ]
+  },
+  {
+    "version": "0.1.116",
+    "date": "2026-12-11",
+    "notes": [
+      "First official release candidate"
+    ]
+  }
 ]
