@@ -1,7 +1,7 @@
 {
-  "versionCode": 312,
-  "versionName": "0.1.127",
+  "versionCode": 313,
+  "versionName": "0.1.128",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.127-beta/ValFlix.apk",
-  "notes": "• Search: public WeTrakr lists now show up next to Trakt and MDBList lists, even if you haven't linked WeTrakr\n• WeTrakr: Now Playing on wetrakr.com follows along while you watch, including pausing, resuming and skipping\n• WeTrakr: fixed extra requests while keeping up with changes from other devices\n• WeTrakr: your username now shows in Settings › Accounts\n• WeTrakr: a short busy moment no longer pauses it for the rest of the day\n• Log submission refinements"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.128-beta/ValFlix.apk",
+  "notes": "• WeTrakr lists in Search now show for people who linked WeTrakr\n• WeTrakr lists from Search load as you scroll, so big lists open faster\n• WeTrakr: changes from other devices are picked up with far fewer requests, and none are missed if they arrive a few seconds late\n• WeTrakr: resume points update right after you stop watching, without reading them all again\n• Log submission refinements"
 }
