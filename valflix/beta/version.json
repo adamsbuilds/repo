@@ -1,7 +1,7 @@
 {
-  "versionCode": 313,
-  "versionName": "0.1.128",
+  "versionCode": 314,
+  "versionName": "0.1.129",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.128-beta/ValFlix.apk",
-  "notes": "• WeTrakr lists in Search now show for people who linked WeTrakr\n• WeTrakr lists from Search load as you scroll, so big lists open faster\n• WeTrakr: changes from other devices are picked up with far fewer requests, and none are missed if they arrive a few seconds late\n• WeTrakr: resume points update right after you stop watching, without reading them all again\n• Log submission refinements"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.129-beta/ValFlix.apk",
+  "notes": "• WeTrakr: marking things watched no longer re-reads all your resume points each time, so it uses far fewer requests\n• WeTrakr: resume points from playback on other devices are picked up within a minute or so"
 }
