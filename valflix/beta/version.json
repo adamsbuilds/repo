@@ -1,7 +1,7 @@
 {
-  "versionCode": 311,
-  "versionName": "0.1.126",
+  "versionCode": 312,
+  "versionName": "0.1.127",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.126-beta/ValFlix.apk",
-  "notes": "• Collections: picking the film you came from now goes back to its page at the top, instead of looking like it sent you back\n• Collections: Open collection on a film you opened from that collection goes back to it, with your place kept\n• WeTrakr: clearer message when ValFlix's shared daily WeTrakr allowance runs out\n• WeTrakr: rows fill back in on their own if the allowance comes back early\n• WeTrakr: checks for changes less often when the shared allowance is nearly used up, so it lasts for everyone\n• Log submission refinements"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.127-beta/ValFlix.apk",
+  "notes": "• Search: public WeTrakr lists now show up next to Trakt and MDBList lists, even if you haven't linked WeTrakr\n• WeTrakr: Now Playing on wetrakr.com follows along while you watch, including pausing, resuming and skipping\n• WeTrakr: fixed extra requests while keeping up with changes from other devices\n• WeTrakr: your username now shows in Settings › Accounts\n• WeTrakr: a short busy moment no longer pauses it for the rest of the day\n• Log submission refinements"
 }
