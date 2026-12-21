@@ -1,7 +1,7 @@
 {
-  "versionCode": 326,
-  "versionName": "0.1.130",
+  "versionCode": 327,
+  "versionName": "0.1.131",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.130-beta/ValFlix.apk",
-  "notes": "• New: Sync watch providers (Settings › Accounts). Pick two or more linked accounts, press Check to see what each one would get, then Sync. Only watch history and resume points are copied; watchlists and lists aren't touched, and nothing is ever removed\n• Title page: the episode row opens already in place, Cast & Crew starts on the first person, and switching seasons starts on episode 1 or the one you're up to\n• Search, person pages, collections and See all now show watched marks and \"left\" counts right after switching watch provider\n• WeTrakr: resume points from other apps come through more reliably, with fewer requests\n• Settings: \"Clear resume points\" is now \"Clear watch history on this device\", which says what it actually clears\n• Fixed: marking something unwatched on PunchPlay did nothing\n• Fixed: rows didn't update after marking something unwatched on Simkl\n• Fixed: Simkl anime films (like Spirited Away) showed up as unrelated TV shows\n• Fixed: on Trakt, a show in a big library could briefly look unwatched"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.131-beta/ValFlix.apk",
+  "notes": "• Continue Watching and Next Episode: shows you're caught up on no longer appear until their next episode has aired\n• Trakt: a show you just watched or marked updates its next episode right away\n• WeTrakr: marking a whole season or show watched shows the check marks straight away"
 }
