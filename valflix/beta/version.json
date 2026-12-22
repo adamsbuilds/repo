@@ -1,7 +1,7 @@
 {
-  "versionCode": 327,
-  "versionName": "0.1.131",
+  "versionCode": 331,
+  "versionName": "0.1.132",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.131-beta/ValFlix.apk",
-  "notes": "• Continue Watching and Next Episode: shows you're caught up on no longer appear until their next episode has aired\n• Trakt: a show you just watched or marked updates its next episode right away\n• WeTrakr: marking a whole season or show watched shows the check marks straight away"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.132-beta/ValFlix.apk",
+  "notes": "• New: mouse support. Click to open, hold the left button for a card's menu, drag rows and pages to move them, right-click to go back, and the wheel moves Home and the tabs a row at a time\n• New: with poster cards, you can hide the titles under posters (Settings › Appearance)\n• Fixed: a foreign film whose only English track is commentary now plays its main audio (with your foreign-audio subtitles) instead of the commentary"
 }
