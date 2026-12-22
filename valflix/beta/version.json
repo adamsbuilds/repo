@@ -1,7 +1,7 @@
 {
-  "versionCode": 334,
-  "versionName": "0.1.133",
+  "versionCode": 335,
+  "versionName": "0.1.134",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.133-beta/ValFlix.apk",
-  "notes": "• New: Drop. From the card menu in Continue Watching, Next Episode and Movies in Progress, drop a show or movie to take it out of those rows. It's also marked dropped on your watch provider where it supports it (Trakt, Simkl and MDBList: shows; WeTrakr and PunchPlay: shows and movies). Play it again, or press Un-drop on its title page, to bring it back\n• Shows dropped on Trakt or WeTrakr's own site no longer appear in Continue Watching or Next Episode\n• New: Loading page. With Autoplay on, a clean loading screen with the title's artwork covers the source search until playback starts. Press OK or tap to choose a source yourself instead. On by default (Settings › Sources & Playback)"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.134-beta/ValFlix.apk",
+  "notes": "• Continue Watching and Next Episode: shows you'd caught up on now come back when a new season or episode comes out, however long ago you last watched them (Trakt and WeTrakr; Simkl and MDBList now check for new episodes more often)\n• A newly released episode moves its show to the front of Continue Watching and Next Episode on release day. Whatever you watch after that still comes first\n• Simkl: anime films (like Spirited Away or Akira) now show as films with their right title, and can be marked unwatched"
 }
