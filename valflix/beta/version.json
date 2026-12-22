@@ -1,7 +1,7 @@
 {
-  "versionCode": 331,
-  "versionName": "0.1.132",
+  "versionCode": 334,
+  "versionName": "0.1.133",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.132-beta/ValFlix.apk",
-  "notes": "• New: mouse support. Click to open, hold the left button for a card's menu, drag rows and pages to move them, right-click to go back, and the wheel moves Home and the tabs a row at a time\n• New: with poster cards, you can hide the titles under posters (Settings › Appearance)\n• Fixed: a foreign film whose only English track is commentary now plays its main audio (with your foreign-audio subtitles) instead of the commentary"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.133-beta/ValFlix.apk",
+  "notes": "• New: Drop. From the card menu in Continue Watching, Next Episode and Movies in Progress, drop a show or movie to take it out of those rows. It's also marked dropped on your watch provider where it supports it (Trakt, Simkl and MDBList: shows; WeTrakr and PunchPlay: shows and movies). Play it again, or press Un-drop on its title page, to bring it back\n• Shows dropped on Trakt or WeTrakr's own site no longer appear in Continue Watching or Next Episode\n• New: Loading page. With Autoplay on, a clean loading screen with the title's artwork covers the source search until playback starts. Press OK or tap to choose a source yourself instead. On by default (Settings › Sources & Playback)"
 }
