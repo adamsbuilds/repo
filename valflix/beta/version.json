@@ -1,7 +1,7 @@
 {
-  "versionCode": 345,
-  "versionName": "0.1.136",
+  "versionCode": 349,
+  "versionName": "0.1.137",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.136-beta/ValFlix.apk",
-  "notes": "• Trakt: shows on your watchlist that you haven't started no longer show up in Next Episode and Continue Watching as S1 E1\n• Anime with an English dub plays in English again\n• AVI, WMV and other older video files now play properly, including ones that froze or had sound but no picture\n• If Trakt doesn't recognize a title and won't save your spot, ValFlix keeps it on this device so you can still resume"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.137-beta/ValFlix.apk",
+  "notes": "• Episodes that start streaming before their TV date now show up in Next Episode and Continue Watching once they're out, when TVmaze has the earlier date\n• Those episodes no longer say Upcoming, and get a picture when TMDb doesn't have one yet"
 }
