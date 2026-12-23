@@ -1,7 +1,7 @@
 {
-  "versionCode": 335,
-  "versionName": "0.1.134",
+  "versionCode": 340,
+  "versionName": "0.1.135",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.134-beta/ValFlix.apk",
-  "notes": "• Continue Watching and Next Episode: shows you'd caught up on now come back when a new season or episode comes out, however long ago you last watched them (Trakt and WeTrakr; Simkl and MDBList now check for new episodes more often)\n• A newly released episode moves its show to the front of Continue Watching and Next Episode on release day. Whatever you watch after that still comes first\n• Simkl: anime films (like Spirited Away or Akira) now show as films with their right title, and can be marked unwatched"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.135-beta/ValFlix.apk",
+  "notes": "• Trakt: Continue Watching and Next Episode now use Trakt's own Up Next list, so they load faster and match Trakt more closely\n• Trakt: movies you've finished no longer linger in Continue Watching because of an old paused spot\n• Opening something and backing out right away (under 2%) no longer leaves it in progress on your watch provider, and marking something watched always clears its paused spot\n• Dropped titles now leave the row even when you've scrolled far into it, and Hide from Home removes the card right away\n• The loading page is now always used with Autoplay (its setting is gone), and shows that Back cancels"
 }
