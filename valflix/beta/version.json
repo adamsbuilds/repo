@@ -1,7 +1,7 @@
 {
-  "versionCode": 340,
-  "versionName": "0.1.135",
+  "versionCode": 345,
+  "versionName": "0.1.136",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.135-beta/ValFlix.apk",
-  "notes": "• Trakt: Continue Watching and Next Episode now use Trakt's own Up Next list, so they load faster and match Trakt more closely\n• Trakt: movies you've finished no longer linger in Continue Watching because of an old paused spot\n• Opening something and backing out right away (under 2%) no longer leaves it in progress on your watch provider, and marking something watched always clears its paused spot\n• Dropped titles now leave the row even when you've scrolled far into it, and Hide from Home removes the card right away\n• The loading page is now always used with Autoplay (its setting is gone), and shows that Back cancels"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.136-beta/ValFlix.apk",
+  "notes": "• Trakt: shows on your watchlist that you haven't started no longer show up in Next Episode and Continue Watching as S1 E1\n• Anime with an English dub plays in English again\n• AVI, WMV and other older video files now play properly, including ones that froze or had sound but no picture\n• If Trakt doesn't recognize a title and won't save your spot, ValFlix keeps it on this device so you can still resume"
 }
