@@ -1,7 +1,7 @@
 {
-  "versionCode": 349,
-  "versionName": "0.1.137",
+  "versionCode": 354,
+  "versionName": "0.1.138",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.137-beta/ValFlix.apk",
-  "notes": "• Episodes that start streaming before their TV date now show up in Next Episode and Continue Watching once they're out, when TVmaze has the earlier date\n• Those episodes no longer say Upcoming, and get a picture when TMDb doesn't have one yet"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.138-beta/ValFlix.apk",
+  "notes": "• Full Blu-ray disc copies now play in the normal player, with language names on their tracks when the disc has them. If one won't play there, the backup player tries it\n• Blu-ray disc sound: TrueHD, DTS-HD and uncompressed tracks, with Atmos and DTS:X passed along to receivers that take them\n• Discs that split the movie into several files play as one movie with Premiumize, AllDebrid and TorBox\n• Subtitle size: Small to Huge, in Settings and the player's Subtitles panel. It works on picture subtitles too\n• Clearer subtitle list: repeated group tags are gone, duplicates are numbered, and each one says Text or Picture\n• Unlabeled forced subtitles are spotted by how few lines they have, and used when your subtitles are set to forced\n• Videos start with the controls hidden, so OK skips the intro right away\n• After a skip, sound and subtitles wait for the picture instead of running ahead of it\n• New picture option: Slight zoom\n• Landscape rows among posters now match the landscape card size\n• Night mode and Dialogue boost could leave the backup player silent. It now always plays the original sound"
 }
