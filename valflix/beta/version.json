@@ -1,7 +1,7 @@
 {
-  "versionCode": 370,
-  "versionName": "0.1.141",
+  "versionCode": 372,
+  "versionName": "0.1.142",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.141-beta/ValFlix.apk",
-  "notes": "• Source list: an episode from a pack shows its own size, the whole pack's size and how many episodes are in it\n• Autoplay's size limit goes by the episode's own size, so big season packs aren't skipped for their total. If your cloud copy is over the limit, a message says so\n• Packs known not to have your episode are left out, and a file that's clearly a different episode won't play in its place\n• Results from a different show with a similar name are left out\n• Packs show their real quality and dub labels\n• Cloud rows: pressing a show opens its page, with the cloud icon on the episodes you have. Movies still play right away\n• Remove from cloud asks which copy when you have more than one, and cards show how many there are. Adds and removals show up right away\n• Autoplay says when it's playing from your cloud, and picks a copy in your language first\n• Add packs to cloud now catches every season pack, and Autoplay picks the fullest one when they're otherwise alike\n• Simkl: shows it keeps as one but TMDb splits, like Monster and The Haunting, now work for watched marks, Next Episode, resume points and your watchlist\n• New: How long they stay up (Playback, under Content warnings at the start). Choose 5 to 10 seconds; it's 7 unless you change it\n• Files your device can't play are remembered and listed lower\n• Changing source after the backup player goes back to the normal player\n• Backup player: subtitles for signs and foreign lines no longer start in another language\n• Movie pages: going back up from a collection works properly with the remote"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.142-beta/ValFlix.apk",
+  "notes": "• Source list: an add-on that fails now shows its error, like \"error 502\" or \"no answer\", instead of 0\n• Source list: your debrids are only named when something was checked on them. Links that don't need one, like Plex or Easynews, say they play directly\n• Clearer message when results were found but your filters hide them all"
 }
