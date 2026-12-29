@@ -1,7 +1,7 @@
 {
-  "versionCode": 372,
-  "versionName": "0.1.142",
+  "versionCode": 374,
+  "versionName": "0.1.143",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.142-beta/ValFlix.apk",
-  "notes": "• Source list: an add-on that fails now shows its error, like \"error 502\" or \"no answer\", instead of 0\n• Source list: your debrids are only named when something was checked on them. Links that don't need one, like Plex or Easynews, say they play directly\n• Clearer message when results were found but your filters hide them all"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.143-beta/ValFlix.apk",
+  "notes": "• WeTrakr: a show you're caught up on now comes back to Continue Watching and Next Episode when a new episode or season comes out\n• WeTrakr: shows you've paused or dropped stay out of those rows\n• WeTrakr: those rows refresh when the day changes, so a TV left on overnight picks up new episodes"
 }
