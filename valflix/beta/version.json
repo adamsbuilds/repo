@@ -1,7 +1,7 @@
 {
-  "versionCode": 374,
-  "versionName": "0.1.143",
+  "versionCode": 376,
+  "versionName": "0.1.144",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.143-beta/ValFlix.apk",
-  "notes": "• WeTrakr: a show you're caught up on now comes back to Continue Watching and Next Episode when a new episode or season comes out\n• WeTrakr: shows you've paused or dropped stay out of those rows\n• WeTrakr: those rows refresh when the day changes, so a TV left on overnight picks up new episodes"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.144-beta/ValFlix.apk",
+  "notes": "• New: play from your own Plex, Jellyfin or Emby server, or a Plex server shared with you. Set it up in Settings › My servers: link Plex with a code, or enter your Jellyfin or Emby address and sign in\n• Servers: your movies and shows get a colored badge on their artwork: gold for Plex, purple for Jellyfin, green for Emby. Library gets a \"New on\" row for each server\n• Servers: your own files show in the source list right away, and you can play one while your add-ons are still being searched\n• Servers: Plex may ask for a Plex Pass or Remote Watch Pass to watch away from the server's home network. That's Plex's rule, and ValFlix shows you its message\n• New: choose your player from a list in Settings › Playback, or pick from a small menu each time\n• Other players: your place is now saved from VLC, MX Player, Kodi and others that report it, and Kodi closes when the video ends to bring you back to ValFlix\n• If a source stops working partway, your place is kept. Autoplay carries on with the next source, otherwise the source list opens\n• Episode searches with lots of season packs are faster\n• Source list: new results coming in no longer move you back to the top\n• Different shows with exactly the same name are told apart better\n• Large and Extra large buffers now stay topped up\n• Settings: when there's more than one box to fill in, like a user name and then a password, each one starts empty"
 }
