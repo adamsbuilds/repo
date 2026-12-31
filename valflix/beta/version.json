@@ -1,7 +1,7 @@
 {
-  "versionCode": 381,
-  "versionName": "0.1.145",
+  "versionCode": 382,
+  "versionName": "0.1.146",
   "channel": "beta",
-  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.145-beta/ValFlix.apk",
-  "notes": "• Dolby and DTS sound stay on when Match frame rate changes your TV's refresh rate\n• Dolby sound holds up better when you skip several times in a row\n• Home: Continue Watching and Next Episode load faster, most of all when you're watching a lot of shows\n• Home: a slow Continue Watching row no longer holds up the rows below it\n• Add-ons: when an add-on sends back an error, like a wrong key, you see its message instead of a source that won't play\n• Sources: with only Real-Debrid or AllDebrid linked, ValFlix explains when Hide uncached has hidden everything, with a button to show the sources\n• Settings › Add-ons: a tip on which kind of add-on link works best with your debrid\n• Servers: one that's stuck no longer holds up the source list\n• Servers: Plex keeps your progress up to date in every player\n• Servers: your own Plex server at home also works over a regular http connection\n• Other players: more versions of Kodi are recognized, and Kodi can freeze for a moment without losing your place"
+  "apkUrl": "https://github.com/adamsbuilds/ValFlix/releases/download/v0.1.146-beta/ValFlix.apk",
+  "notes": "• Episodes you mark watched on your tracker's website now show their check marks on the show's page, even if you'd already opened it in ValFlix\n• Recently Watched: something you just marked on another device or website gets its check mark right away\n• A show's check mark goes away when new episodes come out, without restarting ValFlix"
 }
